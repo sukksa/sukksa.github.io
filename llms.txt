@@ -1,0 +1,33 @@
+﻿# Sukksa's Blog
+> Sukksa 的个人博客：记录前端学习与日常。I Love the World and Everything In It.
+
+## Key Pages
+- [主页](https://sukksa.github.io/)
+- [归档](https://sukksa.github.io/archive/)
+- [关于我](https://sukksa.github.io/about/)
+- [友链](https://sukksa.github.io/friends/): 这里是我的朋友们，欢迎互相访问交流
+- [动态](https://sukksa.github.io/dynamic/): 随手记下此刻的想法与日常。
+- [项目](https://sukksa.github.io/projects/): 这里展示我开发过的项目
+- [bangumi](https://sukksa.github.io/bangumi/): 记录我的二次元之旅
+
+## Recent Posts
+- [常用表达方式 · 建议、命名与时间顺序](https://sukksa.github.io/posts/japanese/particle/11-%E5%B8%B8%E7%94%A8%E8%A1%A8%E8%BE%BE%E6%96%B9%E5%BC%8F--%E5%BB%BA%E8%AE%AE%E5%91%BD%E5%90%8D%E4%B8%8E%E6%97%B6%E9%97%B4%E9%A1%BA%E5%BA%8F/): 整理「～たほうがいい」和「～という～」的用法，比较「前に」「とき」「てから」「あとで」怎样表示动作的先后，以及动词基本形和た形的选择。
+- [日常寒暄用语与常见应答](https://sukksa.github.io/posts/japanese/particle/12-%E6%97%A5%E5%B8%B8%E5%AF%92%E6%9A%84%E7%94%A8%E8%AF%AD%E4%B8%8E%E5%B8%B8%E8%A7%81%E5%BA%94%E7%AD%94/): 按场景整理 30 条日常寒暄用语和常见应答，区分出门与迎送、用餐与致谢、请求与回应、道别与慰问，并用对话说明「すみません」的三种用法。
+- [助动词 · 否定、愿望、样态、传闻与推测](https://sukksa.github.io/posts/japanese/particle/13-%E5%8A%A9%E5%8A%A8%E8%AF%8D--%E5%90%A6%E5%AE%9A%E6%84%BF%E6%9C%9B%E6%A0%B7%E6%80%81%E4%BC%A0%E9%97%BB%E4%B8%8E%E6%8E%A8%E6%B5%8B/): 整理「ず」「たがる」「がる」的接续与用法，区分「そうだ」的传闻和样态两义，比较「ようだ」「らしい」「みたいだ」表示推测、比喻和典型特征时的区别。
+- [助动词 · 可能、使役、被动、使役被动与命令、禁止的表达](https://sukksa.github.io/posts/japanese/particle/14-%E5%8A%A9%E5%8A%A8%E8%AF%8D--%E5%8F%AF%E8%83%BD%E4%BD%BF%E5%BD%B9%E8%A2%AB%E5%8A%A8%E4%BD%BF%E5%BD%B9%E8%A2%AB%E5%8A%A8%E4%B8%8E%E5%91%BD%E4%BB%A4%E7%A6%81%E6%AD%A2%E7%9A%84%E8%A1%A8%E8%BE%BE/): 按三类动词整理可能、使役、被动、使役被动、命令与禁止的变形。结合例句辨别「られる」的两种含义、使役句中「を」和「に」的选择，以及「待たされる」等缩约形式。
+- [补助动词、形式体言和接续助词等 · 动词て形与补助动词的搭配](https://sukksa.github.io/posts/japanese/particle/15-%E8%A1%A5%E5%8A%A9%E5%8A%A8%E8%AF%8D%E5%BD%A2%E5%BC%8F%E4%BD%93%E8%A8%80%E5%92%8C%E6%8E%A5%E7%BB%AD%E5%8A%A9%E8%AF%8D%E7%AD%89--%E5%8A%A8%E8%AF%8D%E3%81%A6%E5%BD%A2%E4%B8%8E%E8%A1%A5%E5%8A%A9%E5%8A%A8%E8%AF%8D%E7%9A%84%E6%90%AD%E9%85%8D/): 用开窗、备餐和出门办事等场景辨析「てある」「ている」「ておく」，比较「ていく」「てくる」的空间方向与时间变化，整理「てしまう」「てみる」和常用口语缩约。
+- [补助动词、形式体言和接续助词等 · 移动路径的「を」、形式体言与接续助词](https://sukksa.github.io/posts/japanese/particle/16-%E8%A1%A5%E5%8A%A9%E5%8A%A8%E8%AF%8D%E5%BD%A2%E5%BC%8F%E4%BD%93%E8%A8%80%E5%92%8C%E6%8E%A5%E7%BB%AD%E5%8A%A9%E8%AF%8D%E7%AD%89--%E7%A7%BB%E5%8A%A8%E8%B7%AF%E5%BE%84%E7%9A%84%E3%82%92%E5%BD%A2%E5%BC%8F%E4%BD%93%E8%A8%80%E4%B8%8E%E6%8E%A5%E7%BB%AD%E5%8A%A9%E8%AF%8D/): 区分移动路径和离开点的「を」，梳理「こと」「ということ」，分七组讲解「の」，比较「のです／んです」「から」「ので」和表示转折、用途的「のに」。
+- [许可、禁止与义务的表达及常用接尾词](https://sukksa.github.io/posts/japanese/particle/17-%E8%AE%B8%E5%8F%AF%E7%A6%81%E6%AD%A2%E4%B8%8E%E4%B9%89%E5%8A%A1%E7%9A%84%E8%A1%A8%E8%BE%BE%E5%8F%8A%E5%B8%B8%E7%94%A8%E6%8E%A5%E5%B0%BE%E8%AF%8D/): 从「可以去」「不能去」「必须去」「不必去」区分许可、禁止和义务，整理「すぎる」「だす」「つづける」「やすい」「にくい」「がたい」「方」的接续与用法。
+- [时间、动作阶段、举例与列举的表达](https://sukksa.github.io/posts/japanese/particle/18-%E6%97%B6%E9%97%B4%E5%8A%A8%E4%BD%9C%E9%98%B6%E6%AE%B5%E4%B8%BE%E4%BE%8B%E4%B8%8E%E5%88%97%E4%B8%BE%E7%9A%84%E8%A1%A8%E8%BE%BE/): 区分「あいだに」「うちに」「までに」，用「ところ」说明动作的三个阶段，比较「たところだ」与「たばかり」，整理提议、选择、举例和并列理由的表达。
+- [比较、程度、数量、推测与打算的表达](https://sukksa.github.io/posts/japanese/particle/19-%E6%AF%94%E8%BE%83%E7%A8%8B%E5%BA%A6%E6%95%B0%E9%87%8F%E6%8E%A8%E6%B5%8B%E4%B8%8E%E6%89%93%E7%AE%97%E7%9A%84%E8%A1%A8%E8%BE%BE/): 辨析「ほうが」「ほど～ない」「より」的比较方向，区分「も」与「もう」表达的数量和范围，比较「かもしれない」「でしょう」「つもり」「はず」的语气与依据。
+- [条件、愿望、目的与限定的表达](https://sukksa.github.io/posts/japanese/particle/20-%E6%9D%A1%E4%BB%B6%E6%84%BF%E6%9C%9B%E7%9B%AE%E7%9A%84%E4%B8%8E%E9%99%90%E5%AE%9A%E7%9A%84%E8%A1%A8%E8%BE%BE/): 用旅行场景辨析「たら・なら・ば・と」，区分「ために」的原因和目的，梳理「ように」表示目标、转告、变化与努力的用法，比较「しか～ない」和「だけ」。
+- [决定、变化、依据、感受与疑问、转述等表达](https://sukksa.github.io/posts/japanese/particle/21-%E5%86%B3%E5%AE%9A%E5%8F%98%E5%8C%96%E4%BE%9D%E6%8D%AE%E6%84%9F%E5%8F%97%E4%B8%8E%E7%96%91%E9%97%AE%E8%BD%AC%E8%BF%B0%E7%AD%89%E8%A1%A8%E8%BE%BE/): 区分自己的选择、已经定下的安排与状态变化，辨析「ないで」和「なくて」，梳理消息来源、感官体验、句中疑问、经历与能力，以及引用、判断和打算的表达。
+- [授受动词、授受补助动词与请求表达](https://sukksa.github.io/posts/japanese/particle/22-%E6%8E%88%E5%8F%97%E5%8A%A8%E8%AF%8D%E6%8E%88%E5%8F%97%E8%A1%A5%E5%8A%A9%E5%8A%A8%E8%AF%8D%E4%B8%8E%E8%AF%B7%E6%B1%82%E8%A1%A8%E8%BE%BE/): 从物品和帮助的传递方向辨析「あげる・もらう・くれる・やる」及其て形搭配，区分谦让语和尊敬语，比较请别人帮忙与请求对方允许自己做事的表达。
+- [礼貌用语与尊敬语的特殊动词及常用句型](https://sukksa.github.io/posts/japanese/particle/23-%E7%A4%BC%E8%B2%8C%E7%94%A8%E8%AF%AD%E4%B8%8E%E5%B0%8A%E6%95%AC%E8%AF%AD%E7%9A%84%E7%89%B9%E6%AE%8A%E5%8A%A8%E8%AF%8D%E5%8F%8A%E5%B8%B8%E7%94%A8%E5%8F%A5%E5%9E%8B/): 从接待、问候和师生对话辨析「ございます」「でございます」与尊敬语，整理「いらっしゃる」等特殊形式，比较「れる／られる」「お／ご～になる」和几种指示、请求的说法。
+- [自谦语的特殊动词与常用句型](https://sukksa.github.io/posts/japanese/particle/24-%E8%87%AA%E8%B0%A6%E8%AF%AD%E7%9A%84%E7%89%B9%E6%AE%8A%E5%8A%A8%E8%AF%8D%E4%B8%8E%E5%B8%B8%E7%94%A8%E5%8F%A5%E5%9E%8B/): 从接电话、拜访和请人帮忙的场景，梳理「おる」「参る」「申す」「伺う」等自谦动词，区分「お／ご～する」「お／ご～いたす」「～ておる」和「～ていただく」的动作主体与敬意对象。
+- [N5 语法附录 · 动词变形、句子变形、格助词与计数方法](https://sukksa.github.io/posts/japanese/particle/%E9%99%84%E5%BD%951-n5-%E8%AF%AD%E6%B3%95%E9%99%84%E5%BD%95--%E5%8A%A8%E8%AF%8D%E5%8F%98%E5%BD%A2%E5%8F%A5%E5%AD%90%E5%8F%98%E5%BD%A2%E6%A0%BC%E5%8A%A9%E8%AF%8D%E4%B8%8E%E8%AE%A1%E6%95%B0%E6%96%B9%E6%B3%95/): 对照 116 个常用动词的五种形式，查阅四类谓语的敬体与简体、九个格助词的用法和九组计数读法。
+- [N4 语法附录 · 易混淆的文法句型辨析](https://sukksa.github.io/posts/japanese/particle/%E9%99%84%E5%BD%952-n4-%E8%AF%AD%E6%B3%95%E9%99%84%E5%BD%95--%E6%98%93%E6%B7%B7%E6%B7%86%E7%9A%84%E6%96%87%E6%B3%95%E5%8F%A5%E5%9E%8B%E8%BE%A8%E6%9E%90/): 按接续、语境和表达重点对照 13 组易混句型，从传闻与推测、时间与条件到意向和授受，逐例说明替换后意思会怎样改变。
+- [疑问词的分类、读法与用法](https://sukksa.github.io/posts/japanese/particle/04-%E7%96%91%E9%97%AE%E8%AF%8D%E7%9A%84%E5%88%86%E7%B1%BB%E8%AF%BB%E6%B3%95%E4%B8%8E%E7%94%A8%E6%B3%95/): 按个数、价格、时间、人物、评价、方法和原因区分常用疑问词，辨析「何」的两种读法与「何で」的不同含义。
+- [格助词 · 分类及「が・から・で・と・に」的用法](https://sukksa.github.io/posts/japanese/particle/05-%E6%A0%BC%E5%8A%A9%E8%AF%8D--%E5%88%86%E7%B1%BB%E5%8F%8A%E3%81%8C%E3%81%8B%E3%82%89%E3%81%A7%E3%81%A8%E3%81%AB%E7%9A%84%E7%94%A8%E6%B3%95/): 按主格、宾格、领格和补格整理格助词，结合例句辨析「が・から・で・と・に」表示的主语、来源、场所、方式、对象与目的等关系。
+- [格助词 · 「の・へ・まで・を」的用法与辨析](https://sukksa.github.io/posts/japanese/particle/06-%E6%A0%BC%E5%8A%A9%E8%AF%8D--%E3%81%AE%E3%81%B8%E3%81%BE%E3%81%A7%E3%82%92%E7%9A%84%E7%94%A8%E6%B3%95%E4%B8%8E%E8%BE%A8%E6%9E%90/): 整理「の」连接名词、代替名词和标出从句主语的用法，对照「へ」「に」「まで」表示的方向、目的地和终点，区分「を」标出的动作对象、经过场所和离开点。
+- [并列助词与提示助词的用法（列举・对比・限定）](https://sukksa.github.io/posts/japanese/particle/07-%E5%B9%B6%E5%88%97%E5%8A%A9%E8%AF%8D%E4%B8%8E%E6%8F%90%E7%A4%BA%E5%8A%A9%E8%AF%8D%E7%9A%84%E7%94%A8%E6%B3%95%E5%88%97%E4%B8%BE%E5%AF%B9%E6%AF%94%E9%99%90%E5%AE%9A/): 用「と・や・か」区分列举和选择，辨析「も・は」的追加、对比与否定范围，比较「しか・だけ」的语气，并整理「くらい・ぐらい・など」的用法。
